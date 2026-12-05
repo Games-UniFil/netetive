@@ -36,3 +36,7 @@ func _input(event: InputEvent) -> void:
 
 func voltar_para_escritorio() -> void:
 	get_tree().change_scene_to_file("res://Scenes/Escritorio.tscn")
+
+
+func _on_tb_tutorial_1_pressed() -> void:
+	pass # Replace with function body.

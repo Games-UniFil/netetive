@@ -1,0 +1,13 @@
+[gd_scene format=3 uid="uid://hj8nhehwcvnk"]
+
+[ext_resource type="Texture2D" uid="uid://bp17j2lqim03o" path="res://Sprites/inicial.jpg" id="1_6rs07"]
+[ext_resource type="Script" uid="uid://8iiy02cq7m1b" path="res://Scripts/tela_inicial.gd" id="1_rrt2p"]
+
+[node name="TelaInicial" type="Node2D" unique_id=1030457526]
+script = ExtResource("1_rrt2p")
+
+[node name="TextureRect" type="TextureRect" parent="." unique_id=1155264542]
+offset_right = 1155.0
+offset_bottom = 647.0
+texture = ExtResource("1_6rs07")
+expand_mode = 1

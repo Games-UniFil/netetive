@@ -11,7 +11,7 @@ config_version=5
 [application]
 
 config/name="Netetive"
-run/main_scene="uid://bfj610dpgmmi7"
+run/main_scene="uid://hj8nhehwcvnk"
 config/features=PackedStringArray("4.6", "Forward Plus")
 config/icon="res://icon.svg"
 

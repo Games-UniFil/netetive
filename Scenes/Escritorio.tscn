@@ -13,6 +13,7 @@
 [ext_resource type="Texture2D" uid="uid://cu4qb0kkiivrj" path="res://Sprites/livro_estatico.png" id="9_qblfu"]
 [ext_resource type="Script" uid="uid://cn13lwsqcwowk" path="res://Scripts/Tela/btn_abrir_livro.gd" id="10_qblfu"]
 [ext_resource type="PackedScene" uid="uid://dbgntenlpqicl" path="res://Scenes/LivroDicas.tscn" id="11_qblfu"]
+[ext_resource type="PackedScene" uid="uid://beg1aiwheqxc3" path="res://Scenes/tutorial.tscn" id="14_xtao4"]
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_agita"]
 draw_center = false
@@ -20,8 +21,8 @@ draw_center = false
 [node name="Node2D" type="Node2D" unique_id=772582035]
 
 [node name="Sprite2D" type="Sprite2D" parent="." unique_id=1432055408]
-position = Vector2(576.99994, 325)
-scale = Vector2(0.86250937, 0.80750006)
+position = Vector2(610.28436, 349.99997)
+scale = Vector2(0.91248596, 0.86999995)
 texture = ExtResource("1_qdhbh")
 metadata/_edit_lock_ = true
 
@@ -40,10 +41,10 @@ grow_horizontal = 2
 grow_vertical = 2
 
 [node name="Quadro_avisos" type="TextureButton" parent="." unique_id=709997482]
-offset_left = 180.0
-offset_top = 166.0
-offset_right = 1260.0
-offset_bottom = 814.0
+offset_left = 192.00002
+offset_top = 172.0
+offset_right = 1272.0
+offset_bottom = 820.0
 scale = Vector2(0.35, 0.35)
 action_mode = 0
 texture_normal = ExtResource("2_xtao4")
@@ -51,10 +52,10 @@ script = ExtResource("3_qucxe")
 metadata/_edit_lock_ = true
 
 [node name="Cafeteira" type="TextureButton" parent="." unique_id=42442695]
-offset_left = -8.0
-offset_top = 255.0
-offset_right = 1072.0
-offset_bottom = 903.0
+offset_left = -13.0
+offset_top = 284.0
+offset_right = 1067.0
+offset_bottom = 932.0
 scale = Vector2(0.22, 0.22)
 action_mode = 0
 texture_normal = ExtResource("4_qin2m")
@@ -62,10 +63,10 @@ script = ExtResource("4_rsnx6")
 metadata/_edit_lock_ = true
 
 [node name="BtnUpgrades" type="TextureButton" parent="." unique_id=1036206567 node_paths=PackedStringArray("painel_upgrades")]
-offset_left = 450.0
-offset_top = 264.0
-offset_right = 1530.0
-offset_bottom = 912.0
+offset_left = 519.0
+offset_top = 293.0
+offset_right = 1599.0
+offset_bottom = 941.0
 scale = Vector2(0.25, 0.25)
 texture_normal = ExtResource("7_7pxlk")
 script = ExtResource("5_8lfxk")
@@ -109,10 +110,10 @@ text = "Voltar"
 [node name="Score" parent="." unique_id=1420922170 instance=ExtResource("8_843fw")]
 
 [node name="AbrirLivro" type="TextureButton" parent="." unique_id=523158383]
-offset_left = 371.0
-offset_top = 365.0
-offset_right = 1635.0
-offset_bottom = 1213.0
+offset_left = 417.0
+offset_top = 393.0
+offset_right = 1681.0
+offset_bottom = 1241.0
 scale = Vector2(0.1, 0.1)
 texture_normal = ExtResource("9_qblfu")
 script = ExtResource("10_qblfu")
@@ -120,6 +121,9 @@ metadata/_edit_lock_ = true
 
 [node name="LivroDicas" parent="." unique_id=727300142 instance=ExtResource("11_qblfu")]
 visible = false
+
+[node name="Tutorial" parent="." unique_id=1004420869 instance=ExtResource("14_xtao4")]
+layer = 20
 
 [connection signal="pressed" from="Quadro_avisos" to="Quadro_avisos" method="_on_pressed"]
 [connection signal="pressed" from="Cafeteira" to="Cafeteira" method="_on_pressed"]

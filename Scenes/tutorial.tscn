@@ -1,0 +1,60 @@
+[gd_scene format=3 uid="uid://beg1aiwheqxc3"]
+
+[ext_resource type="Script" uid="uid://cxwutwyouushi" path="res://Scripts/Tutorial/tutorial_jogo.gd" id="1_p8jf4"]
+[ext_resource type="Script" uid="uid://cp30prl3lg35d" path="res://Scripts/Tutorial/pagina_tutorial.gd" id="2_feyax"]
+[ext_resource type="Texture2D" uid="uid://b6ugwj16wdfyq" path="res://Sprites/1-a.png" id="3_i6t4g"]
+[ext_resource type="Texture2D" uid="uid://dj2gyvtjx2gjr" path="res://Sprites/Tutorial/tutorial tela.png" id="4_h2ono"]
+[ext_resource type="Texture2D" uid="uid://x4tv80dxe1sg" path="res://Sprites/1-b.png" id="4_p8jf4"]
+[ext_resource type="Texture2D" uid="uid://dpduwhyqoklxw" path="res://Sprites/2-a.png" id="5_70gml"]
+[ext_resource type="Texture2D" uid="uid://cxsh4svnvqjla" path="res://Sprites/Tutorial/tutorial diagnostico.png" id="5_on4kn"]
+[ext_resource type="Texture2D" uid="uid://cnlvqcc1mtc4b" path="res://Sprites/2-c.png" id="7_8va2t"]
+[ext_resource type="Texture2D" uid="uid://d2kvasowueycf" path="res://Sprites/3-b.png" id="9_8mnmb"]
+[ext_resource type="Texture2D" uid="uid://cm7qe77kx8ef" path="res://Sprites/3-c.png" id="10_koko0"]
+
+[sub_resource type="Resource" id="Resource_omtrn"]
+script = ExtResource("2_feyax")
+imagem_a = ExtResource("3_i6t4g")
+texto_a = "BEM-VINDO AO NETetive
+Você trabalha com segurança digital. Em cada trabalho há um problema escondido em um site, mensagem ou tela, e você precisa achá-lo.
+
+Para começar, clique na cafeteira: o expediente vai das 8h às 17h."
+imagem_b = ExtResource("4_p8jf4")
+texto_b = "Os trabalhos do dia aparecem nesta lista. Clique em Aceitar para começar. Cada um mostra o título, quanto paga e uma descrição do caso."
+metadata/_custom_type_script = "uid://cp30prl3lg35d"
+
+[sub_resource type="Resource" id="Resource_lsb8r"]
+script = ExtResource("2_feyax")
+imagem_a = ExtResource("5_70gml")
+texto_a = "COMO PROCURAR O PROBLEMA
+O site é dividido em quadrantes invisíveis. Clique em um ponto e escolha Inspecionar para verificar aquele quadrante.
+
+Ele pode ou não ser suspeito. Se estiver limpo, continue procurando em outro ponto."
+imagem_b = ExtResource("4_h2ono")
+texto_b = "Clique em qualquer ponto do site para abrir o menu:
+Inspecionar: verifica o quadrante.
+Investigar: dá 1 dica (depois de achar o alvo).
+Diagnosticar: escolhe a categoria.
+Ignorar: marca um ponto já conferido.
+Encerrar: finaliza o trabalho."
+imagem_c = ExtResource("7_8va2t")
+texto_c = "Achou! O quadrante fica marcado de vermelho e o Diagnosticar é liberado."
+metadata/_custom_type_script = "uid://cp30prl3lg35d"
+
+[sub_resource type="Resource" id="Resource_ap3ea"]
+script = ExtResource("2_feyax")
+imagem_a = ExtResource("5_on4kn")
+texto_a = "DIAGNOSTICAR
+Depois de achar o alvo, clique em Diagnosticar e escolha a categoria do problema.
+
+Para acertar o trabalho é preciso: alvo certo + categoria certa. Quando terminar, clique em Encerrar."
+imagem_b = ExtResource("9_8mnmb")
+texto_b = "O resultado só aparece no fim do dia, no relatório. Cada acerto rende dinheiro e fama. Gaste o dinheiro em upgrades no computador do Escritório; a fama traz mais trabalhos."
+imagem_c = ExtResource("10_koko0")
+texto_c = "Em dúvida? Abra o Livro de Dicas: ele ensina a reconhecer cada tipo de golpe. Pode consultar quando quiser, sem penalidade."
+metadata/_custom_type_script = "uid://cp30prl3lg35d"
+
+[node name="Tutorial" type="CanvasLayer" unique_id=1004420869]
+script = ExtResource("1_p8jf4")
+paginas = Array[ExtResource("2_feyax")]([SubResource("Resource_omtrn"), SubResource("Resource_lsb8r"), SubResource("Resource_ap3ea")])
+abrir_na_primeira_vez = true
+resetar_marca_ao_iniciar_jogo = true

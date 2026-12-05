@@ -39,10 +39,10 @@ texture = ExtResource("3_w1jdw")
 expand_mode = 1
 
 [node name="ImagemBase" type="TextureRect" parent="Sprite2D" unique_id=744804896]
-offset_left = -385.0
+offset_left = -388.2353
 offset_top = -286.0
-offset_right = 385.0
-offset_bottom = 143.0
+offset_right = 391.1515
+offset_bottom = 151.99017
 texture = ExtResource("3_w1jdw")
 expand_mode = 1
 
