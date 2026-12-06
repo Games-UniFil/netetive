@@ -3,11 +3,11 @@
 [ext_resource type="Script" uid="uid://cxhc2vr8d6442" path="res://Scripts/Tela/Main_select_script.gd" id="1_2ep5m"]
 [ext_resource type="Texture2D" uid="uid://cq6r74v0jf6xr" path="res://Sprites/Computador tela LCD.png" id="1_2m0fk"]
 [ext_resource type="Texture2D" uid="uid://b63c5sgaj3dsl" path="res://Sprites/background-Pc.jpg" id="3_w1jdw"]
+[ext_resource type="Texture2D" uid="uid://dha78b0ppbmvp" path="res://Sprites/bookIcon.png" id="4_otqlo"]
 [ext_resource type="Theme" uid="uid://btb15t1ftymvc" path="res://Temas/12.tres" id="7_otqlo"]
 [ext_resource type="PackedScene" uid="uid://dbgntenlpqicl" path="res://Scenes/LivroDicas.tscn" id="9_otqlo"]
 [ext_resource type="PackedScene" uid="uid://jtkkvoxesbp6" path="res://Scenes/modulo_inspecao.tscn" id="10_2ep5m"]
 [ext_resource type="PackedScene" uid="uid://di8ebtlmueqde" path="res://Scenes/modulo_trabalho.tscn" id="12_mkaev"]
-[ext_resource type="Texture2D" uid="uid://uhviytogc2lr" path="res://icon.svg" id="14_fgk2u"]
 [ext_resource type="Script" uid="uid://cn13lwsqcwowk" path="res://Scripts/Tela/btn_abrir_livro.gd" id="15_3mv3w"]
 
 [node name="Node2D" type="Node2D" unique_id=1409207445]
@@ -55,7 +55,7 @@ offset_left = 1017.0
 offset_top = 519.0
 offset_right = 1145.0
 offset_bottom = 647.0
-texture_normal = ExtResource("14_fgk2u")
+texture_normal = ExtResource("4_otqlo")
 script = ExtResource("15_3mv3w")
 
 [node name="VBoxPrazosHud" type="VBoxContainer" parent="CanvasLayer" unique_id=1673080912]

@@ -5,9 +5,9 @@ signal expediente_encerrado
 signal relogio_atualizado(hora_formatada: String)
 signal trabalho_disponibilizado(agendado: TrabalhoAgendado)
 
-@export var trabalhos_base_dia: int = 6   # mínimo garantido/dia — cresce com fama via CalculadoraFama, ver iniciar_expediente()
+@export var trabalhos_base_dia: int = 8   # mínimo garantido/dia — cresce com fama via CalculadoraFama, ver iniciar_expediente()
 @export var quantidade_trabalhos_iniciais: int = 2
-@export var minutos_por_segundo_real: float = 4.0
+@export var minutos_por_segundo_real: float = 2.25
 
 var hora_atual: float = 0.0
 var _proximo_indice_agenda: int = 0
