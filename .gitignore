@@ -13,8 +13,8 @@
 mono/
 data_*/
 
-# Arquivos de exportação (se você configurar senhas de Android/iOS futuramente)
-export_presets.cfg
+# Saída da exportação (o export_presets.cfg é versionado: o deploy depende dele)
+/build/
 
 # Arquivos de sistema do Windows/Mac
 Thumbs.db
